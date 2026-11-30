@@ -1,0 +1,862 @@
+/* style.css: one stylesheet for every page of the Web Island site */
+
+/* =========================================================
+   Home : Page d'acceuil 
+   =========================================================*/
+
+@font-face {
+    font-family: "Pirates";
+    src: url("../RESSOURCES/FONTS/Pirates.ttf");
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #222222;
+    background-color: #e8d5b0;
+    background-image: url("../RESSOURCES/PICTURES/BACKGROUNDS/old_paper_background.jpg");
+    background-size: cover;
+    text-align: center;
+}
+
+h1,
+h2 {
+    font-family: "Pirates", Georgia, serif;
+    text-shadow: 2px 2px 2px white, -2px -2px 2px white;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+/* Barre de navigation en Flexbox */
+nav ul {
+    margin: 0;
+    padding: 10px;
+    list-style: none;
+    background-color: #3b2a1a;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav a {
+    display: block;
+    padding: 8px 16px;
+    color: white;
+    text-decoration: none;
+}
+
+nav .current {
+    background-color: #8b5a2b;
+    border-radius: 4px;
+}
+
+/* Les cartes postales */
+.postcards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.postcard {
+    flex: 1 1 280px;
+    max-width: 400px;
+    margin: 10px;
+    padding: 10px;
+    border: 1px dotted #000000;
+    border-radius: 5px;
+}
+
+.tree {
+    background-image: linear-gradient(moccasin, white);
+}
+
+.dolls {
+    background-image: linear-gradient(mediumseagreen, white);
+}
+
+.waterfall {
+    background-image: linear-gradient(royalblue, white);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Lien de la grotte et footer */
+.cave-link img {
+    opacity: 0.6;
+    transition: opacity 0.5s linear;
+}
+
+.cave-link:hover img {
+    opacity: 1;
+}
+
+footer {
+    padding: 16px;
+    font-size: 16px;
+}
+
+.map-page {
+color: white;
+background-color: #2b1d12;
+background-image: url("../RESSOURCES/PICTURES/BACKGROUNDS/cave_background.png");
+}
+.map-page h1,
+.map-page h2 {
+text-shadow: 2px 2px 4px black;
+}
+/* The map can scroll sideways on a small screen */
+.map-area {
+overflow-x: auto;
+padding: 50px 0;
+}
+.map {
+margin: 0 auto;
+border-collapse: collapse;
+border: 6px double gold;
+box-shadow: 0 0 45px 20px goldenrod;
+}
+.map td {
+padding: 0;
+}
+.map img {
+display: block;
+width: 150px;
+height: 150px;
+max-width: none;
+}
+
+/* =========================================================
+   The Treasure Map
+   =========================================================*/
+
+/* 1. Texte "red line" en rouge clair lisible sur fond sombre */
+.red-line {
+    color: #ff5c5c;
+}
+
+/* 2. Tableau du journal d'expédition (.log) et ses cellules */
+.log {
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: rgba(20, 12, 6, 0.85);
+}
+
+.log th,
+.log td {
+    border: 1px solid #ffd966;
+    padding: 8px 12px;
+}
+
+/* 3. Liens clairs sur la page de la carte (.map-page) */
+.map-page a {
+    color: #ffd966;
+}
+
+
+/* =========================================================
+   LEGENDS PAGE (Profil : Older eyes)
+   =========================================================*/
+
+.page-legends {
+    background-color: #ffffff;
+    background-image: none;
+    color: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 21px;
+    line-height: 1.8;
+}
+
+
+.page-legends h1,
+.page-legends h2 {
+    color: #000000;
+    text-shadow: none;
+}
+
+
+.page-legends nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+}
+
+
+.page-legends a {
+    color: #ffffff;
+    font-weight: bold;
+    padding: 8px 12px;
+    display: inline-block;
+}
+
+
+.page-legends .treasure-box {
+    max-width: 800px;
+    margin: 32px auto;
+    padding: 0 16px;
+}
+
+
+.page-legends .treasure-box img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+}
+
+
+.page-legends .treasure-box ol li {
+    margin-bottom: 12px;
+}
+
+
+.page-legends .treasure-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+
+.page-legends .treasure-table th,
+.page-legends .treasure-table td {
+    border: 2px solid #000000;
+    padding: 10px;
+    text-align: left;
+}
+
+
+.page-legends .treasure-table th {
+    background-color: #e6e6e6;
+    color: #000000;
+}
+
+.page-legends footer a {
+    color: #ff0000;
+    font-weight: bold;
+    text-decoration: underline;
+}
+/* =========================================================
+   The Russian Dolls Relics (Profil : On the phone)
+   =========================================================*/
+
+.page-relics{
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 14px 20px;
+}
+.page-relics .key-image {
+    width: 180px;
+}
+/* =========================================================
+THE FOUND TREASURE CHEST (Profil : In a hurry)
+=========================================================*/
+
+
+/* Contenu centré, largeur limitée pour une lecture rapide */
+.page-chest main {
+   max-width: 900px;
+   margin: 0 auto;
+   padding: 12px 16px;
+}
+
+
+.page-chest .chest-intro {
+   font-size: 20px;
+   margin-top: 0;
+}
+
+
+/* Titres de section simples et lisibles (pas de police décorative) */
+.page-chest h2 {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 24px;
+   margin-top: 0;
+   text-shadow: none;
+}
+
+
+/* Encadrés courts, alignés à gauche pour un balayage rapide */
+.page-chest .chest-box {
+   margin: 16px 0;
+   padding: 16px 20px;
+   background-color: rgba(255, 250, 235, 0.95);
+   border: 2px solid #8b5a2b;
+   border-radius: 8px;
+   text-align: left;
+}
+
+
+/* Le tableau récapitulatif ressort en premier */
+.page-chest .chest-summary {
+   border: 4px solid #b8860b;
+}
+
+
+/* Le tableau peut défiler sur petit écran au lieu de déborder */
+.page-chest .table-wrap {
+   overflow-x: auto;
+}
+
+
+.page-chest .chest-table {
+   width: 100%;
+   border-collapse: collapse;
+}
+
+
+.page-chest .chest-table th,
+.page-chest .chest-table td {
+   border: 1px solid #8b5a2b;
+   padding: 8px 10px;
+   text-align: left;
+}
+
+
+.page-chest .chest-table th {
+   background-color: #3b2a1a;
+   color: #ffffff;
+}
+
+
+/* Une ligne sur deux colorée : on suit la ligne sans se perdre */
+.page-chest .chest-table tbody tr:nth-child(even) {
+   background-color: #f3e3c3;
+}
+
+
+/* Ligne Total mise en évidence */
+.page-chest .chest-table .total td {
+   font-weight: bold;
+   background-color: #ffd966;
+}
+
+
+/* Sommaire cliquable : on saute directement à la bonne section */
+.page-chest .quick-jump {
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   gap: 10px;
+   list-style: none;
+   padding: 0;
+   margin: 8px 0;
+}
+
+
+.page-chest .quick-jump a {
+   display: block;
+   padding: 10px 18px;
+   background-color: #8b5a2b;
+   color: #ffffff;
+   text-decoration: none;
+   font-weight: bold;
+   border-radius: 6px;
+}
+
+
+.page-chest .quick-jump a:hover {
+   background-color: #3b2a1a;
+}
+
+
+/* Listes courtes et aérées */
+.page-chest .chest-box ul,
+.page-chest .chest-box ol {
+   margin: 0;
+   padding-left: 22px;
+}
+
+
+.page-chest .chest-box li {
+   margin-bottom: 6px;
+}
+
+
+/* Mots-clés en gras et colorés : l'oeil les repère tout de suite */
+.page-chest strong {
+   color: #8b2e00;
+}
+
+
+.page-chest footer a {
+   color: #3b2a1a;
+   font-weight: bold;
+}
+
+/* =========================================================
+  CURSED VS. SAFE TREASURES (Profil : Colour-blind)
+  Règle : aucune information transmise par la couleur seule
+  ========================================================= */
+
+
+/* Palette bleu nuit / jaune : contraste fort et lisible pour tous les daltonismes */
+.page-curse {
+   background-color: #0a1a44;
+   background-image: none;
+   color: #ffffff;
+}
+
+.page-curse h1,
+.page-curse h2,
+.page-curse h3 {
+   color: #ffd400;
+   text-shadow: none;
+}
+
+
+/* Liens soulignés : on ne les repère pas uniquement par leur couleur */
+.page-curse a {
+   color: #ffd400;
+   font-weight: bold;
+   text-decoration: underline;
+}
+
+
+/* Barre de navigation */
+.page-curse nav ul {
+   background-color: #061230;
+}
+
+
+.page-curse nav a {
+   color: #ffffff;
+}
+
+
+.page-curse nav a.current {
+   background-color: #ffd400;
+   color: #0a1a44;
+   text-decoration: none;
+   border-radius: 4px;
+}
+
+
+/* Encadrés de section (sans bordure forte : elles sont réservées aux cartes) */
+.page-curse .curse-box {
+   max-width: 800px;
+   margin: 28px auto;
+   padding: 20px;
+   background-color: #102a6b;
+   border-radius: 8px;
+   text-align: left;
+}
+
+
+.page-curse .curse-box ol li,
+.page-curse .legend li {
+   margin-bottom: 10px;
+}
+
+
+.page-curse .legend {
+   list-style: none;
+   padding: 0;
+}
+
+
+/* Tags texte : [SAFE] = fond jaune, [CURSED] = fond bleu + bordure pointillée */
+.page-curse .tag {
+   display: inline-block;
+   margin-right: 6px;
+   padding: 2px 8px;
+   font-family: "Courier New", monospace;
+   font-weight: bold;
+   border-radius: 4px;
+}
+
+
+.page-curse .tag-safe {
+   background-color: #ffd400;
+   color: #0a1a44;
+   border: 2px solid #ffd400;
+}
+
+
+.page-curse .tag-cursed {
+   background-color: #0a1a44;
+   color: #ffd400;
+   border: 2px dashed #ffd400;
+}
+
+
+/* Cartes des trésors en Flexbox */
+.page-curse .curse-grid {
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   gap: 20px;
+}
+
+
+.page-curse .curse-card {
+   flex: 1 1 280px;
+   max-width: 360px;
+   box-sizing: border-box;
+   padding: 16px;
+   background-color: #0a1a44;
+}
+
+
+/* Bordures distinctes : trait plein = SAFE, tirets épais = CURSED */
+.page-curse .card-safe {
+   border: 4px solid #ffd400;
+}
+
+
+.page-curse .card-cursed {
+   border: 6px dashed #ffd400;
+}
+
+
+.page-curse .curse-card ul {
+   list-style: none;
+   margin: 12px 0 0 0;
+   padding: 0;
+}
+
+
+.page-curse .curse-card li {
+   margin-bottom: 8px;
+}
+
+
+/* Tableau récapitulatif (défile sur petit écran) */
+.page-curse .table-scroll {
+   overflow-x: auto;
+}
+
+
+.page-curse .curse-table {
+   width: 100%;
+   margin-top: 12px;
+   border-collapse: collapse;
+}
+
+
+.page-curse .curse-table th,
+.page-curse .curse-table td {
+   border: 2px solid #ffffff;
+   padding: 10px;
+   text-align: left;
+}
+
+
+.page-curse .curse-table th {
+   background-color: #ffd400;
+   color: #0a1a44;
+}
+
+/* =========================================================
+   WATERFALL PAGE (Older eyes Anti-glare)
+   ========================================================= */
+
+
+/* Mode sombre chaud (bois sombre + texte crème anti-reflet) */
+.page-waterfall {
+    background-color: #241911;
+    background-image: none;
+    color: #f5ebd6;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 21px;
+    line-height: 1.8;
+}
+
+/* Titres lisibles sans police cursive ni ombre floue */
+.page-waterfall h1{
+    text-shadow: none;
+}
+
+
+.page-waterfall h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fbbf24;
+    text-shadow: none;
+}
+
+/* Barre de navigation */
+.page-waterfall nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    list-style: none;
+    padding: 12px;
+}
+
+
+.page-waterfall nav a {
+    color: #f5ebd6;
+    text-decoration: none;
+    padding: 10px 14px;
+    display: inline-block;
+}
+
+
+.page-waterfall nav a.current {
+    background-color: #b45309;
+    color: #ffffff;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+
+/* Encadrés espacés (aucun texte sur une image) */
+.page-waterfall .waterfall-box {
+    max-width: 800px;
+    margin: 36px auto;
+    padding: 28px;
+    background-color: #170f0a;
+    border: 2px solid #78553a;
+    border-radius: 10px;
+    text-align: left;
+}
+
+
+/* Gros boutons du sommaire cliquable */
+.page-waterfall .page-plan {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+.page-waterfall .page-plan li {
+    margin-bottom: 12px;
+}
+
+
+.page-waterfall .page-plan a {
+    display: block;
+    padding: 14px 18px;
+    background-color: #3b2618;
+    color: #fbbf24;
+    border: 1px solid #78553a;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.page-waterfall .page-plan a:hover {
+    background-color: #573823;
+}
+
+
+/* Image centrée et séparée du texte */
+.page-waterfall .waterfall-box img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 24px auto 0 auto;
+    border-radius: 8px;
+}
+
+
+.page-waterfall .waterfall-box ol li {
+    margin-bottom: 14px;
+}
+
+
+/* Tableau contrasté */
+.page-waterfall .waterfall-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+
+.page-waterfall .waterfall-table th,
+.page-waterfall .waterfall-table td {
+    border: 2px solid #78553a;
+    padding: 12px;
+    text-align: left;
+}
+
+
+.page-waterfall .waterfall-table th {
+    background-color: #3b2618;
+    color: #fbbf24;
+}
+
+
+/* Liens du pied de page */
+.page-waterfall footer a {
+    color: #fbbf24;
+    font-weight: bold;
+    text-decoration: underline;
+    padding: 8px;
+}
+
+/* =========================================================
+   WEB ISLAND TREASURE MUSEUM (Profil : On the phone + In a hurry)
+   =========================================================*/
+
+/* Mise en page mobile en colonne unique (idéale à 375px) */
+.page-museum main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px;
+}
+
+/* Cartes lisibles sur petit écran*/
+.page-museum .museum-card {
+    width: 100%;
+    max-width: 480px;
+    margin: 12px 0;
+    padding: 16px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    border-top: 6px solid #4a3520;
+    background-color: rgba(255, 248, 231, 0.95);
+    color: #1a1a1a;
+}
+
+/* Image qui ne déborde pas sur mobile */
+.page-museum .museum-card img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 12px auto;
+    border-radius: 6px;
+}
+
+/* Gros boutons tactiles pour navigation au pouce (On the phone) */
+.page-museum .quick-links {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+}
+
+.page-museum .quick-links li {
+    margin-bottom: 10px;
+}
+
+.page-museum .quick-links a {
+    display: block;
+    padding: 14px 16px;
+    background-color: #4a3520;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.page-museum .quick-links a:hover {
+    background-color: #7c5834;
+}
+
+/* Listes aérées pour lecture rapide (In a hurry) */
+.page-museum ul li,
+.page-museum ol li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Tableau récapitulatif compact */
+.page-museum .museum-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.page-museum .museum-table th,
+.page-museum .museum-table td {
+    border: 1px solid #4a3520;
+    padding: 10px 8px;
+    text-align: left;
+}
+
+.page-museum .museum-table th {
+    background-color: #4a3520;
+    color: #ffffff;
+}
+/* FOOTER LISIBLE POUR LA PAGE MUSEUM (.page-museum) */
+.page-museum footer {
+    color: #ffffff;
+    text-align: center;
+    padding: 16px;
+    margin-top: 24px;
+
+}
+
+.page-museum footer a {
+    color: #ffd966;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.page-museum footer a:hover {
+    color: #ffffff;
+}
+/* AMBIANCE MUSEUM POUR LA PAGE "page-museum" */
+
+/* On applique l'image de fond sur le body */
+.page-museum {
+    /* Définir l'image de fond (chemin relatif correct) */
+    background-image: url('../RESSOURCES/PICTURES/BACKGROUNDS/museum-wall.png');
+    
+    /* Propriétés de l'image de fond : centrée, ne se répète pas, couvre tout l'écran */
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    
+    /* Ajout d'une couleur de fond de secours au cas où l'image ne charge pas */
+    background-color: #e0dcd3;
+}
+
+/* Ajout d'un voile semi-transparent sur le contenu pour la lisibilité */
+.page-museum::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Voile noir semi-transparent (opacité de 50%) */
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: -1; /* Place le voile derrière tout le contenu */
+}
+
+/* Assurons-nous que les cartes ont un fond semi-opaque pour contraster */
+.page-museum .museum-card {
+    /* Fond blanc légèrement transparent (opacité de 90%) */
+    background-color: rgba(255, 248, 231, 0.9);
+    
+    /* Ajout d'une ombre légère pour donner du relief aux cadres d'expositions */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Style des titres et textes pour qu'ils ressortent bien */
+.page-museum header h1,
+.page-museum header p {
+    color: #ffffff;
+    text-shadow: none;
+}
+
+.page-museum .museum-card h2,
+.page-museum .museum-card ul li,
+.page-museum .museum-card ol li {
+    color: #212121; /* Texte très foncé pour contraster avec le fond clair des cartes */
+    text-shadow: none; /* On enlève les ombres de texte pour plus de netteté */
+}
+
+.page-museum .museum-card h2 {
+    font-family: Georgia, serif; /* Police plus élégante pour les titres d'exposition */
+    color: #3a2d1a;
+}

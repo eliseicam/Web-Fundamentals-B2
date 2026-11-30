@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>[TCOWI] Cursed vs. Safe Treasures</title>
+   <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body class="page-curse">
+   <!-- My user: Colour-blind (no information by colour alone: text tags, distinct borders, blue/yellow contrast) -->
+   <header>
+       <h1>Cursed vs. Safe Treasures</h1>
+       <p>Learn to spot the traps of the cave before you touch anything.</p>
+   </header>
+
+
+   <nav>
+       <ul>
+           <li><a href="../index.html">Home</a></li>
+           <li><a href="map.html">Treasure map</a></li>
+           <li><a href="legends.html">Legends</a></li>
+           <li><a href="relics.html">Relics</a></li>
+           <li><a href="chest.html">Found chest</a></li>
+           <li><a class="current" href="curse.html">Cursed items</a></li>
+           <li><a href="waterfall.html">Waterfall</a></li>
+           <li><a href="museum.html">Museum</a></li>
+       </ul>
+   </nav>
+
+
+   <main>
+       <!-- Legend: explains how information is coded without colour -->
+       <section class="curse-box">
+           <h2>How to Read This Page</h2>
+           <p>Every treasure has a <strong>text tag</strong> and a <strong>border style</strong>. Colours are only decoration.</p>
+           <ul class="legend">
+               <li><span class="tag tag-safe">SAFE</span> <strong>Solid border</strong>: you can take it.</li>
+               <li><span class="tag tag-cursed">CURSED</span> <strong>Dashed border</strong>: do not touch it.</li>
+           </ul>
+       </section>
+
+
+       <!-- Section 1: how to recognise a trap -->
+       <section class="curse-box">
+           <h2>Spot the Traps</h2>
+           <p>Run these checks in this order before you pick up any object in the cave:</p>
+           <ol>
+               <li><strong>Look</strong> for a skull carved or stamped on the object.</li>
+               <li><strong>Check the floor</strong>: a loose stone slab hides a trap.</li>
+               <li><strong>Listen</strong>: whispers or cold air near an object are a warning.</li>
+               <li><strong>Still unsure?</strong> Leave a silver coin and walk away.</li>
+           </ol>
+       </section>
+
+
+       <!-- Section 2: one card per treasure -->
+       <section class="curse-box">
+           <h2>The Cave Treasures</h2>
+           <div class="curse-grid">
+               <article class="curse-card card-safe">
+                   <h3><span class="tag tag-safe">SAFE</span> Golden Compass</h3>
+                   <ul>
+                       <li><strong>Found:</strong> roots of the Great Tree</li>
+                       <li><strong>Sign:</strong> no skull, restored</li>
+                       <li><strong>Verdict:</strong> take it</li>
+                   </ul>
+               </article>
+
+
+               <article class="curse-card card-safe">
+                   <h3><span class="tag tag-safe">SAFE</span> Rusty Key</h3>
+                   <ul>
+                       <li><strong>Found:</strong> near the Russian Dolls statues</li>
+                       <li><strong>Sign:</strong> plain metal, silent</li>
+                       <li><strong>Verdict:</strong> take it</li>
+                   </ul>
+               </article>
+
+
+               <article class="curse-card card-safe">
+                   <h3><span class="tag tag-safe">SAFE</span> Ancient Scroll</h3>
+                   <ul>
+                       <li><strong>Found:</strong> the dark cave</li>
+                       <li><strong>Sign:</strong> fragile, no skull</li>
+                       <li><strong>Verdict:</strong> take it gently</li>
+                   </ul>
+               </article>
+
+
+               <article class="curse-card card-cursed">
+                   <h3><span class="tag tag-cursed">CURSED</span> Skull Ring</h3>
+                   <ul>
+                       <li><strong>Found:</strong> deep in the cave, past the red line</li>
+                       <li><strong>Sign:</strong> skull carved on the band</li>
+                       <li><strong>Verdict:</strong> do not touch</li>
+                   </ul>
+               </article>
+
+
+               <article class="curse-card card-cursed">
+                   <h3><span class="tag tag-cursed">CURSED</span> Whispering Goblet</h3>
+                   <ul>
+                       <li><strong>Found:</strong> on a cracked stone altar</li>
+                       <li><strong>Sign:</strong> whispers when lifted</li>
+                       <li><strong>Verdict:</strong> do not touch</li>
+                   </ul>
+               </article>
+
+
+               <article class="curse-card card-cursed">
+                   <h3><span class="tag tag-cursed">CURSED</span> Skull-Stamped Coins</h3>
+                   <ul>
+                       <li><strong>Found:</strong> chest at the cave entrance</li>
+                       <li><strong>Sign:</strong> skull on every coin</li>
+                       <li><strong>Verdict:</strong> do not touch</li>
+                   </ul>
+               </article>
+           </div>
+       </section>
+
+
+       <!-- Section 3: summary table -->
+       <section class="curse-box">
+           <h2>Quick Summary</h2>
+           <div class="table-scroll">
+               <table class="curse-table">
+                   <caption>Safe and cursed treasures of the cave</caption>
+                   <thead>
+                       <tr>
+                           <th scope="col">Treasure</th>
+                           <th scope="col">Tag</th>
+                           <th scope="col">Warning sign</th>
+                       </tr>
+                   </thead>
+                   <tbody>
+                       <tr>
+                           <td>Golden Compass</td>
+                           <td><span class="tag tag-safe">SAFE</span></td>
+                           <td>None</td>
+                       </tr>
+                       <tr>
+                           <td>Rusty Key</td>
+                           <td><span class="tag tag-safe">SAFE</span></td>
+                           <td>None</td>
+                       </tr>
+                       <tr>
+                           <td>Ancient Scroll</td>
+                           <td><span class="tag tag-safe">SAFE</span></td>
+                           <td>None</td>
+                       </tr>
+                       <tr>
+                           <td>Skull Ring</td>
+                           <td><span class="tag tag-cursed">CURSED</span></td>
+                           <td>Skull carved on the band</td>
+                       </tr>
+                       <tr>
+                           <td>Whispering Goblet</td>
+                           <td><span class="tag tag-cursed">CURSED</span></td>
+                           <td>Whispers when lifted</td>
+                       </tr>
+                       <tr>
+                           <td>Skull-Stamped Coins</td>
+                           <td><span class="tag tag-cursed">CURSED</span></td>
+                           <td>Skull on every coin</td>
+                       </tr>
+                   </tbody>
+               </table>
+           </div>
+       </section>
+   </main>
+
+
+   <footer>
+       <p>Made by Nils Ferrier-Caturla - Return to <a href="map.html">the Treasure Map</a> or <a href="../index.html">Home</a></p>
+   </footer>
+</body>
+</html>
+
+
+
+
